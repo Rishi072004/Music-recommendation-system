@@ -1,0 +1,5 @@
+.cache/
+__pycache__/
+.DS_Store
+.env
+audio_features_cache.json
